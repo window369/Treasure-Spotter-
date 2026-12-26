@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.TreasureSpotter" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#174A33</item>
+        <item name="colorAccent">#174A33</item>
+        <item name="android:windowBackground">#174A33</item>
+        <item name="android:statusBarColor">#174A33</item>
+        <item name="android:navigationBarColor">#174A33</item>
+    </style>
+</resources>
